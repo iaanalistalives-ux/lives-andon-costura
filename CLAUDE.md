@@ -48,3 +48,6 @@ Libre durante las pruebas (`and_parametros.REGISTRO_LIBRE` = SI). Rodrigo (rcamo
 - No se sabe qué máquina paró ni el motivo fino: se decidió no pedirlo para no cansar a quien toca.
 - Con una tablet compartida no se sabe qué persona tocó si no se identifica.
 - La cronología que originó la herramienta (cambio al estilo 24323 de Theory en la Línea 4, oct-2026; 24323 es un estilo, no una OP) tiene más detalle por máquina del que este panel recoge.
+
+## Franja de título (desde el 22/12/2026, pedido de Christian)
+`index.html` lleva arriba la franja LIVES con logo, nombre y adornos animados propios (semáforo, timbre, cronómetro y línea de pulso; verde), como Cambio de estilo pero con otros dibujos. Bloque `apBandaCss` + `<header id="apBanda">`. Se quita al entregar el paquete a Sistemas.
