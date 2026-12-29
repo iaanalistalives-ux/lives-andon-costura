@@ -50,4 +50,4 @@ Libre durante las pruebas (`and_parametros.REGISTRO_LIBRE` = SI). Rodrigo (rcamo
 - La cronología que originó la herramienta (cambio al estilo 24323 de Theory en la Línea 4, oct-2026; 24323 es un estilo, no una OP) tiene más detalle por máquina del que este panel recoge.
 
 ## Franja de título (desde el 22/12/2026, pedido de Christian)
-`index.html` lleva arriba la franja LIVES con logo, nombre y adornos animados propios (semáforo, timbre y cronómetro; verde), como Cambio de estilo pero con otros dibujos. Bloque `apBandaCss` + `<header id="apBanda">`. Sin líneas ni dibujos que recorran el borde (Christian, 22/12/2026). Se quita al entregar el paquete a Sistemas.
+`index.html` lleva arriba la franja LIVES con logo, nombre y adornos animados propios (semáforo, timbre y cronómetro; fondo verde igual al de Cambio de estilo desde el 29/12/2026), como Cambio de estilo pero con otros dibujos. Bloque `apBandaCss` + `<header id="apBanda">`. Sin líneas ni dibujos que recorran el borde (Christian, 22/12/2026). Se quita al entregar el paquete a Sistemas.
